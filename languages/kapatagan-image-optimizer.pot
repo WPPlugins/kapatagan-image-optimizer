@@ -1,0 +1,1745 @@
+# Copyright (C) 2026 Kapatagan
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Kapatagan Image Optimizer 1.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kapatagan-image-optimizer\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T06:51:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: kapatagan-image-optimizer\n"
+
+#. Plugin Name of the plugin
+#: kapatagan-image-optimizer.php
+#: includes/class-kimo-admin.php:56
+#: includes/class-kimo-media.php:63
+#: includes/class-kimo-media.php:91
+msgid "Kapatagan Image Optimizer"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: kapatagan-image-optimizer.php
+msgid "https://kapatagan.dev/projects/image-optimizer/"
+msgstr ""
+
+#. Description of the plugin
+#: kapatagan-image-optimizer.php
+msgid "Makes images smaller on your own server, with WebP and AVIF copies and backups of the originals. Free; nothing leaves your site."
+msgstr ""
+
+#. Author of the plugin
+#: kapatagan-image-optimizer.php
+msgid "Kapatagan"
+msgstr ""
+
+#. Author URI of the plugin
+#: kapatagan-image-optimizer.php
+msgid "https://kapatagan.dev/"
+msgstr ""
+
+#: includes/class-kimo-admin.php:57
+msgid "Image Optimizer"
+msgstr ""
+
+#: includes/class-kimo-admin.php:64
+#: includes/class-kimo-admin.php:856
+msgid "Overview"
+msgstr ""
+
+#: includes/class-kimo-admin.php:65
+#: includes/class-kimo-admin.php:1173
+#: includes/class-kimo-plugin.php:318
+msgid "Settings"
+msgstr ""
+
+#: includes/class-kimo-admin.php:66
+#: includes/class-kimo-admin.php:1030
+#: includes/class-kimo-admin.php:1424
+msgid "Optimize library"
+msgstr ""
+
+#: includes/class-kimo-admin.php:67
+#: includes/class-kimo-admin.php:1105
+#: includes/class-kimo-admin.php:1550
+msgid "Your server"
+msgstr ""
+
+#: includes/class-kimo-admin.php:164
+#: includes/class-kimo-admin.php:1055
+msgid "Checking your media library…"
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:166
+#: includes/class-kimo-admin.php:1057
+msgid "%s images found so far."
+msgstr ""
+
+#: includes/class-kimo-admin.php:167
+msgid "Done. Your library check is complete."
+msgstr ""
+
+#: includes/class-kimo-admin.php:168
+msgid "Your server needed a break. Trying again in a moment…"
+msgstr ""
+
+#: includes/class-kimo-admin.php:169
+msgid "Testing"
+msgstr ""
+
+#: includes/class-kimo-admin.php:170
+msgid "Speed test finished. Updating the page…"
+msgstr ""
+
+#: includes/class-kimo-admin.php:171
+msgid "The speed test stopped early. Reload the page and try again."
+msgstr ""
+
+#: includes/class-kimo-admin.php:172
+msgid "Check your whole library again? Images already found are kept."
+msgstr ""
+
+#: includes/class-kimo-admin.php:173
+msgid "s"
+msgstr ""
+
+#: includes/class-kimo-admin.php:174
+msgid "smaller"
+msgstr ""
+
+#: includes/class-kimo-admin.php:175
+#: includes/class-kimo-admin.php:1630
+msgid "Didn't work on this server"
+msgstr ""
+
+#: includes/class-kimo-admin.php:176
+msgid "Tuning picture quality for"
+msgstr ""
+
+#: includes/class-kimo-admin.php:177
+msgid "Optimizing new uploads…"
+msgstr ""
+
+#: includes/class-kimo-admin.php:178
+msgid "New uploads are optimized."
+msgstr ""
+
+#: includes/class-kimo-admin.php:179
+#: includes/class-kimo-admin.php:1449
+msgid "Resume"
+msgstr ""
+
+#: includes/class-kimo-admin.php:180
+#: includes/class-kimo-admin.php:1509
+msgid "Resume restoring"
+msgstr ""
+
+#: includes/class-kimo-admin.php:181
+msgid "Deleting backups… images done:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:182
+msgid "All backups deleted."
+msgstr ""
+
+#: includes/class-kimo-admin.php:183
+msgid "Loading the page…"
+msgstr ""
+
+#: includes/class-kimo-admin.php:184
+msgid "The check didn't work. Try again, or open the page yourself."
+msgstr ""
+
+#: includes/class-kimo-admin.php:185
+#: includes/class-kimo-admin.php:670
+#: includes/class-kimo-admin.php:690
+msgid "All done. Every image in your library has been looked at."
+msgstr ""
+
+#: includes/class-kimo-admin.php:186
+#: includes/class-kimo-media.php:47
+msgid "Working…"
+msgstr ""
+
+#: includes/class-kimo-admin.php:187
+msgid "Without backups, optimized originals can't be put back. Turn backups off?"
+msgstr ""
+
+#: includes/class-kimo-admin.php:214
+#: includes/class-kimo-admin.php:411
+#: includes/class-kimo-admin.php:424
+#: includes/class-kimo-admin.php:437
+#: includes/class-kimo-admin.php:702
+#: includes/class-kimo-admin.php:715
+#: includes/class-kimo-media.php:245
+msgid "You don't have permission to do this."
+msgstr ""
+
+#. translators: 1: file name, 2: pixel size, possibly empty
+#: includes/class-kimo-admin.php:390
+msgid "Working on %1$s%2$s."
+msgstr ""
+
+#: includes/class-kimo-admin.php:392
+msgid "This one is taking a long time. If it doesn't move, skip it."
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:491
+msgid "Restoring. %s image to go."
+msgid_plural "Restoring. %s images to go."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:495
+#: includes/class-kimo-admin.php:688
+msgid "Paused. %s image to go."
+msgid_plural "Paused. %s images to go."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: images restored, 2: images that had no backup
+#: includes/class-kimo-admin.php:499
+msgid "Done. %1$s images put back as they were; %2$s had no backup, so only their copies were removed."
+msgstr ""
+
+#: includes/class-kimo-admin.php:524
+msgid "No images from your media library were found on that page."
+msgstr ""
+
+#. translators: 1: HTTP status, 2: size of the HTML received, 3: number of uploads URLs found, 4: number of picture tags found
+#: includes/class-kimo-admin.php:528
+msgid "What the check received: status %1$s, %2$s of HTML, %3$s links to the uploads folder, %4$s picture tags."
+msgstr ""
+
+#. translators: %s: page title
+#: includes/class-kimo-admin.php:530
+msgid "Page title: \"%s\"."
+msgstr ""
+
+#. translators: %s: page title
+#: includes/class-kimo-admin.php:530
+msgid "The page has no title tag."
+msgstr ""
+
+#: includes/class-kimo-admin.php:532
+msgid "The response looks like a firewall or bot challenge (Cloudflare or similar), not the page."
+msgstr ""
+
+#. translators: %s: cache header value
+#: includes/class-kimo-admin.php:536
+msgid "Cache header: %s."
+msgstr ""
+
+#. translators: %s: server header value
+#: includes/class-kimo-admin.php:540
+msgid "Server: %s."
+msgstr ""
+
+#. translators: 1: number of images, 2: AVIF count, 3: WebP count, 4: JPEG/PNG count
+#: includes/class-kimo-admin.php:545
+msgid "%1$s images from your media library: %2$s served as AVIF, %3$s as WebP, %4$s as JPEG/PNG."
+msgstr ""
+
+#. translators: 1: size before, 2: size now, 3: percent
+#: includes/class-kimo-admin.php:548
+msgid "Image weight for a modern browser: %1$s before, %2$s now (%3$s%% less)."
+msgstr ""
+
+#: includes/class-kimo-admin.php:551
+msgid "Images served as JPEG/PNG have no copy yet (not optimized yet, or the copy wasn't smaller)."
+msgstr ""
+
+#: includes/class-kimo-admin.php:566
+msgid "about a minute"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/class-kimo-admin.php:570
+msgid "about %d minute"
+msgid_plural "about %d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: hours
+#: includes/class-kimo-admin.php:574
+msgid "about %d hour"
+msgid_plural "about %d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: days
+#: includes/class-kimo-admin.php:577
+msgid "about %d day"
+msgid_plural "about %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: time with this screen open, 2: time in the background
+#: includes/class-kimo-admin.php:591
+msgid "Time left: %1$s with this screen open, or %2$s in the background."
+msgstr ""
+
+#: includes/class-kimo-admin.php:592
+msgid "(First guess. It gets more exact after a few images.)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:618
+msgid "Your hosting plan:"
+msgstr ""
+
+#. translators: 1: free, 2: plan limit
+#: includes/class-kimo-admin.php:620
+msgid "%1$s free of %2$s"
+msgstr ""
+
+#: includes/class-kimo-admin.php:622
+msgid "Free space:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:622
+msgid "Your host doesn't show this. The plugin stops safely if the disk fills up."
+msgstr ""
+
+#: includes/class-kimo-admin.php:624
+msgid "Free on the server's disk:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:626
+msgid "This is the whole server's disk. Your hosting plan probably allows much less, and the plugin can't see that limit here. Set a space limit in Settings so it stays within your plan."
+msgstr ""
+
+#: includes/class-kimo-admin.php:632
+msgid "Files your plan allows:"
+msgstr ""
+
+#. translators: 1: files still available, 2: limit
+#: includes/class-kimo-admin.php:634
+msgid "%1$s more of %2$s"
+msgstr ""
+
+#: includes/class-kimo-admin.php:638
+msgid "Your space limit for the plugin:"
+msgstr ""
+
+#. translators: 1: used, 2: limit
+#: includes/class-kimo-admin.php:640
+msgid "%1$s of %2$s used"
+msgstr ""
+
+#: includes/class-kimo-admin.php:644
+msgid "Your file limit for the plugin:"
+msgstr ""
+
+#. translators: 1: used, 2: limit
+#: includes/class-kimo-admin.php:646
+msgid "%1$s of %2$s new files"
+msgstr ""
+
+#: includes/class-kimo-admin.php:661
+msgid "Waiting for your chosen hours. It continues by itself."
+msgstr ""
+
+#: includes/class-kimo-admin.php:664
+msgid "Your server is busier than usual, so the plugin is taking a break. It continues by itself."
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:667
+msgid "Working. %s image to go."
+msgid_plural "Working. %s images to go."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-kimo-admin.php:673
+msgid "Paused: the space limit you set is reached. Raise it in Settings, then press Resume."
+msgstr ""
+
+#: includes/class-kimo-admin.php:676
+msgid "Paused: close to the number of files your hosting plan or your own limit allows. Raise the limit, then press Resume."
+msgstr ""
+
+#: includes/class-kimo-admin.php:679
+msgid "Paused: your server refused to save a file, so the disk or your hosting plan is full. Free up space or raise the plan's limit, then press Resume."
+msgstr ""
+
+#: includes/class-kimo-admin.php:682
+msgid "Paused: your hosting plan's disk space is almost used up. Free up space or raise the plan's limit, then press Resume."
+msgstr ""
+
+#: includes/class-kimo-admin.php:685
+msgid "Paused: your server is running low on disk space. Free up space, then press Resume."
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:693
+msgid "%s image is ready to be optimized."
+msgid_plural "%s images are ready to be optimized."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:693
+msgid "Nothing to optimize yet."
+msgstr ""
+
+#: includes/class-kimo-admin.php:738
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-kimo-admin.php:739
+msgid "Checked again."
+msgstr ""
+
+#: includes/class-kimo-admin.php:740
+msgid "Counts updated."
+msgstr ""
+
+#: includes/class-kimo-admin.php:766
+msgid "Enjoying Kapatagan Image Optimizer?"
+msgstr ""
+
+#: includes/class-kimo-admin.php:767
+msgid "It's free, with no paid version and no ads. If it helps your site, you can buy us a coffee. It keeps the updates coming!"
+msgstr ""
+
+#: includes/class-kimo-admin.php:769
+msgid "Need help or found a problem?"
+msgstr ""
+
+#: includes/class-kimo-admin.php:774
+#: includes/class-kimo-plugin.php:332
+msgid "☕ Buy me a coffee"
+msgstr ""
+
+#: includes/class-kimo-admin.php:806
+msgid "No, not on this server"
+msgstr ""
+
+#. translators: %s: list of engine names, e.g. "GD, Imagick"
+#: includes/class-kimo-admin.php:809
+msgid "Yes, with %s"
+msgstr ""
+
+#: includes/class-kimo-admin.php:820
+msgid "Very busy server"
+msgstr ""
+
+#: includes/class-kimo-admin.php:820
+msgid "Your server was already working hard before we started. We'll go gently so your visitors don't notice."
+msgstr ""
+
+#: includes/class-kimo-admin.php:821
+msgid "Shared hosting"
+msgstr ""
+
+#: includes/class-kimo-admin.php:821
+msgid "Your site shares a server with other sites, with set limits for each one."
+msgstr ""
+
+#: includes/class-kimo-admin.php:822
+msgid "Big shared server"
+msgstr ""
+
+#: includes/class-kimo-admin.php:822
+msgid "A powerful machine that is shared with other work, so we keep a steady pace."
+msgstr ""
+
+#: includes/class-kimo-admin.php:823
+msgid "Your own server (or a quiet one)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:823
+msgid "Looks like a VPS or a server with room to spare."
+msgstr ""
+
+#: includes/class-kimo-admin.php:824
+msgid "Your own server (VPS), fairly busy"
+msgstr ""
+
+#: includes/class-kimo-admin.php:824
+msgid "Looks like a VPS that is already busy with your site's own traffic, so we keep a steady pace."
+msgstr ""
+
+#: includes/class-kimo-admin.php:825
+msgid "Not sure"
+msgstr ""
+
+#: includes/class-kimo-admin.php:825
+msgid "Your host hides some details. That's fine: the speed test tells us what we need."
+msgstr ""
+
+#: includes/class-kimo-admin.php:856
+msgid "How your images are doing, and what the plugin has found so far."
+msgstr ""
+
+#: includes/class-kimo-admin.php:862
+msgid "Free up space, raise the limit, or turn off backups in Settings. Nothing was changed on images that were skipped."
+msgstr ""
+
+#. translators: %s: plugin names, e.g. "Robin Image Optimizer"
+#: includes/class-kimo-admin.php:874
+msgid "%s is also active, so optimizing new uploads is on standby."
+msgstr ""
+
+#: includes/class-kimo-admin.php:877
+msgid "Two optimizers working on the same image would compress it twice. You can still try single images with \"Optimize now\" in the Media Library. When you're ready to switch, turn the other plugin off."
+msgstr ""
+
+#: includes/class-kimo-admin.php:883
+msgid "Optimizing new uploads is turned off in Settings. You can still use \"Optimize now\" in the Media Library, or Optimize library."
+msgstr ""
+
+#: includes/class-kimo-admin.php:890
+msgid "Images found"
+msgstr ""
+
+#: includes/class-kimo-admin.php:891
+#: includes/class-kimo-media.php:176
+msgid "Waiting to be optimized"
+msgstr ""
+
+#: includes/class-kimo-admin.php:892
+#: includes/class-kimo-admin.php:1443
+msgid "Optimized"
+msgstr ""
+
+#: includes/class-kimo-admin.php:893
+msgid "Disk space saved"
+msgstr ""
+
+#: includes/class-kimo-admin.php:895
+msgid "Missing files"
+msgstr ""
+
+#: includes/class-kimo-admin.php:899
+msgid "Missing files: images listed in your media library whose file is no longer on the server (for example, deleted to save space). They are skipped. Posts that still show them will have a broken image."
+msgstr ""
+
+#: includes/class-kimo-admin.php:904
+msgid "Savings"
+msgstr ""
+
+#: includes/class-kimo-admin.php:914
+msgid "Optimized images, before:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:915
+msgid "Same images now (same JPEG/PNG files):"
+msgstr ""
+
+#. translators: 1: size, 2: percent
+#: includes/class-kimo-admin.php:918
+msgid "%1$s (%2$s%% smaller)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:921
+msgid "What a modern browser downloads:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:924
+msgid "Serving WebP/AVIF is off in Settings, so visitors get the JPEG/PNG files above."
+msgstr ""
+
+#. translators: 1: size, 2: percent
+#: includes/class-kimo-admin.php:927
+msgid "%1$s with WebP/AVIF (%2$s%% less)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:932
+msgid "Counts every size of each image. The WebP/AVIF copies and any backups take extra disk space; see Disk space below."
+msgstr ""
+
+#: includes/class-kimo-admin.php:936
+#: includes/class-kimo-admin.php:1240
+msgid "Serving to visitors"
+msgstr ""
+
+#: includes/class-kimo-admin.php:940
+msgid "On, with picture tags."
+msgstr ""
+
+#: includes/class-kimo-admin.php:941
+msgid "Off. Visitors get the JPEG/PNG files."
+msgstr ""
+
+#: includes/class-kimo-admin.php:947
+msgid "Server rewrite rules from an earlier version of this plugin are still in uploads/.htaccess, and the plugin couldn't remove them (the file isn't writable). They may send WebP/AVIF copies the plugin can't check. Remove the lines between \"# BEGIN Kapatagan Image Optimizer\" and \"# END Kapatagan Image Optimizer\" in that file, or make it writable; the plugin tries again daily."
+msgstr ""
+
+#: includes/class-kimo-admin.php:952
+msgid "Serving WebP/AVIF copies is paused: a copy that must not be served could not be removed or blocked (database or file permission problem). Visitors get the JPEG/PNG. Serving resumes after a full check of the uploads folder finds nothing unprotected. The check runs in the background and starts daily on its own."
+msgstr ""
+
+#. translators: %s: number of WebP/AVIF copies checked so far
+#: includes/class-kimo-admin.php:961
+msgid "Checking the uploads folder: %s copies checked so far."
+msgstr ""
+
+#. translators: %s: number of copies
+#: includes/class-kimo-admin.php:969
+msgid "The last check found %s copies (or folders) that could not be checked, blocked or removed. Check file permissions in your uploads folder, then run the check again."
+msgstr ""
+
+#: includes/class-kimo-admin.php:973
+msgid "Check now and resume"
+msgstr ""
+
+#: includes/class-kimo-admin.php:979
+msgid "The plugin can't read its list of copies that must not be served (database table missing or not readable). To stay safe, no WebP/AVIF copies are served until it can. Deactivating and reactivating the plugin creates the table again; if this stays, ask your host about database permissions."
+msgstr ""
+
+#: includes/class-kimo-admin.php:986
+msgid "Re-verifying older images in the background. Their WebP/AVIF copies are served again as each one is done."
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:993
+msgid "%s image was optimized by an earlier version, before fingerprints were kept. Its WebP/AVIF copies are not served, because the plugin can't prove they still match the file."
+msgid_plural "%s images were optimized by an earlier version, before fingerprints were kept. Their WebP/AVIF copies are not served, because the plugin can't prove they still match the files."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-kimo-admin.php:999
+msgid "If you have not replaced these image files since they were optimized, re-verify them: the plugin records their current files and serves their copies again. Restoring them will still ask for confirmation."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1000
+msgid "Only continue if these image files were not replaced since they were optimized. A replaced file would be served with an old WebP/AVIF copy. Re-verify now?"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1000
+msgid "Re-verify older images"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1003
+msgid "Check a page"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1005
+msgid "Check"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1006
+msgid "Paste the address of a post. Shows which images visitors get as AVIF, WebP or JPEG/PNG, and how much lighter they are."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1014
+#: includes/class-kimo-admin.php:1179
+msgid "New uploads"
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:1018
+msgid "%s new upload is waiting to be optimized. It happens in the background, and faster while this screen is open."
+msgid_plural "%s new uploads are waiting to be optimized. It happens in the background, and faster while this screen is open."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-kimo-admin.php:1036
+msgid "Open Optimize library"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1042
+msgid "Library check"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1043
+msgid "Finds every JPEG and PNG in your media library, a little at a time, so your site stays fast. It only reads; it changes nothing."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1046
+msgid "Start library check"
+msgstr ""
+
+#. translators: 1: number of images, 2: date
+#: includes/class-kimo-admin.php:1053
+msgid "Done. Found %1$s images (checked %2$s)."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1062
+msgid "This keeps going in the background, even if you close this screen. It goes faster while this screen is open."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1064
+msgid "Background work isn't running on its own."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1065
+msgid "This often happens when a firewall (for example a \"challenge all visitors\" mode) blocks your site from calling itself. The check still works: keep this screen open and it continues from here."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1069
+#: includes/class-kimo-admin.php:1236
+#: includes/class-kimo-admin.php:1590
+msgid "Check again"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1070
+msgid "Update counts"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1077
+#: includes/class-kimo-admin.php:1314
+#: includes/class-kimo-admin.php:1461
+msgid "Disk space"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1078
+msgid "The plugin checks free space before it writes anything, and pauses before your disk gets full."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1081
+msgid "WebP/AVIF copies:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1082
+msgid "Backups of originals:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1082
+msgid "(backups are off)"
+msgstr ""
+
+#. translators: %d: days
+#: includes/class-kimo-admin.php:1086
+msgid "(deleted after %d day)"
+msgid_plural "(deleted after %d days)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: size, 2: number of images
+#: includes/class-kimo-admin.php:1096
+msgid "Delete all backups (%1$s, %2$s images)? The images stay optimized, but they can no longer be restored to their originals. This can't be undone."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1098
+msgid "Delete all backups now"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1106
+msgid "The plugin works with whatever your server already has. No upgrade needed."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1108
+msgid "Pace:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1109
+msgid "Makes:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1113
+#: includes/class-kimo-admin.php:1604
+msgid "Run the speed test"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1114
+msgid "Takes about a minute. It also tunes picture quality for your server."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1116
+msgid "See the details"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1150
+msgid "Recommended"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1173
+msgid "The defaults already work well. Change only what you need, then click Save."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1180
+msgid "What happens when you add an image to the media library."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1182
+msgid "Make new uploads smaller automatically"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1182
+msgid "Each image (and its sizes) is re-saved smaller under the same name, so links keep working, and WebP/AVIF copies are made next to it."
+msgstr ""
+
+#. translators: %s: plugin names
+#: includes/class-kimo-admin.php:1185
+msgid "Work even though another image optimizer is active"
+msgstr ""
+
+#. translators: %s: plugin names
+#: includes/class-kimo-admin.php:1185
+msgid "%s is active. Leave this off until you turn it off, or images may be compressed twice."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1187
+msgid "Save new JPEG uploads as WebP"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1187
+msgid "Only affects new uploads: the sizes WordPress makes from a new JPEG (thumbnail, medium, large…) are saved as WebP. Images you already have aren't changed, so links in existing posts keep working. Note: some email newsletters and older programs can't show WebP."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1192
+msgid "Backups"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1194
+msgid "Keep a backup of each original"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1194
+msgid "Lets you put any image back with \"Restore original\". Backups are kept in a private folder inside uploads/kapatagan-image-optimizer. Off: originals are replaced for good, which saves the most space."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1197
+msgid "Delete backups after"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-kimo-admin.php:1207
+msgid "Never (keep them)"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-kimo-admin.php:1207
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-kimo-admin.php:1212
+msgid "Recommended: 30 days"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1213
+msgid "Counted from the day each image was optimized. Gives you time to check the pictures, then frees the space. Images whose backup is deleted stay optimized but can't be restored. Backups less than a day old are never deleted automatically."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-kimo-admin.php:1222
+#: includes/class-kimo-admin.php:1594
+msgid "Last checked %s."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1224
+msgid "Not checked yet."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1227
+msgid "Your backups can be downloaded by anyone who knows the address. This server doesn't apply the plugin's .htaccess protection (common with Nginx). Ask your host to deny access to the backups folder, or add a rule like this to the Nginx server block:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1229
+msgid "The path comes from your uploads address. If uploads are served from a CDN or a different folder, ask your host for the right path."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1231
+msgid "At the last check, the web server refused a test file in the backups folder while serving a test file from your uploads folder."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1233
+msgid "Could not confirm that the backups folder is blocked from the web. The check needs to reach your uploads folder from this server; a CDN, firewall or blocked loopback can stop it. Ask your host, or add a rule like this to the Nginx server block:"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1236
+msgid "Checked again every day."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1241
+msgid "How visitors get the smaller WebP/AVIF copies. Browsers that can't show them still get the JPEG or PNG."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1243
+msgid "Method"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1245
+msgid "Picture tags (safe with Cloudflare and page caches)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1246
+msgid "Off (make copies, but don't serve them)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1248
+msgid "Recommended: Picture tags"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1249
+msgid "Picture tags: images in posts, widgets and featured images get the best format the browser supports. Image addresses don't change, so it works with any cache or CDN. Images set as CSS backgrounds by your theme keep the JPEG."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1254
+msgid "WebP and AVIF copies"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1256
+msgid "Copies to make"
+msgstr ""
+
+#. translators: %s: what is made, e.g. "WebP only"
+#: includes/class-kimo-admin.php:1262
+msgctxt "AVIF copies setting"
+msgid "Automatic (now: %s)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1269
+#: includes/class-kimo-admin.php:1381
+msgid "Recommended: Automatic"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1273
+msgid "Automatic compares how much smaller AVIF is than WebP on your server, and how much longer it takes."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1274
+msgid "Your server can't make AVIF, so WebP copies are made."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1281
+msgid "Optimizing your library"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1282
+msgid "When the plugin may work on the images you already have."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1284
+msgid "Hours"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1286
+msgid "Any time"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1287
+msgid "Only during these hours"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1289
+msgid "Recommended: Any time"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1291
+msgid "From"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1297
+msgid "to"
+msgstr ""
+
+#. translators: %s: current site time
+#: includes/class-kimo-admin.php:1307
+msgid "Uses your site's time (now %s). The plugin already slows down when your server is busy, so most sites can leave this on Any time."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1315
+msgid "WebP/AVIF copies and backups use extra space. The plugin always keeps a safety margin free and pauses before it runs out."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1317
+msgid "Space the plugin may use"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1318
+msgid "GB"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1322
+#: includes/class-kimo-admin.php:1346
+msgid "Recommended: 0 (no limit)"
+msgstr ""
+
+#. translators: %s: number of GB
+#: includes/class-kimo-admin.php:1325
+msgid "Suggested: %s GB"
+msgstr ""
+
+#. translators: %s: size used now
+#: includes/class-kimo-admin.php:1332
+msgid "For copies and backups together. 0 means no limit besides the safety margin. Used now: %s."
+msgstr ""
+
+#. translators: %s: plan size
+#: includes/class-kimo-admin.php:1336
+msgid "Your hosting plan's limit (%s) was found and is always respected, so 0 is fine."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1338
+msgid "On shared hosting the plugin usually can't see your plan's limit, so set one here. The suggestion is the estimate for your library plus a quarter."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1344
+msgid "New files the plugin may add"
+msgstr ""
+
+#. translators: 1: files added so far, 2: estimate for the rest
+#: includes/class-kimo-admin.php:1350
+msgid "Hosting plans often limit the number of files too (inodes). Each image adds a WebP copy per size, sometimes AVIF, and backups. Added so far: %1$s. Estimate for the rest of your library: about %2$s."
+msgstr ""
+
+#. translators: %s: file limit
+#: includes/class-kimo-admin.php:1354
+msgid "Your hosting plan's file limit (%s) was found and is always respected."
+msgstr ""
+
+#. translators: %s: email address
+#: includes/class-kimo-admin.php:1361
+msgid "Email me when space runs low"
+msgstr ""
+
+#. translators: %s: email address
+#: includes/class-kimo-admin.php:1361
+msgid "One email to %s each time the plugin pauses for disk space."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1366
+#: includes/class-kimo-admin.php:1369
+#: includes/class-kimo-admin.php:1701
+msgid "Pace"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1367
+msgid "How hard the plugin may work on your server."
+msgstr ""
+
+#. translators: %s: profile name, e.g. Standard
+#: includes/class-kimo-admin.php:1374
+msgctxt "pace setting"
+msgid "Automatic (now: %s)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1382
+msgid "Automatic picks the pace from your server's speed test and how busy it is."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1387
+msgid "When you delete the plugin"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1389
+msgid "Also delete everything Kapatagan Image Optimizer saved"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1389
+msgid "Removes the plugin's records and settings. Your images, their WebP/AVIF copies and the backups folder are kept."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1394
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1424
+msgid "Make the images you already have smaller, newest first, a little at a time."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1427
+msgid "The library check isn't finished yet. Open the Overview and let it finish first, so the plugin knows every image."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1428
+msgid "Go to Overview"
+msgstr ""
+
+#. translators: %s: plugin names
+#: includes/class-kimo-admin.php:1433
+msgid "%s is also active. That's fine for this: images it already compressed are only re-saved if the plugin can still make them at least 10%% smaller at good quality. To avoid double work on new uploads, turn the other optimizer off when you're ready."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1437
+msgid "Progress"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1444
+msgid "To go"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1445
+msgid "Space saved"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1449
+msgid "Start optimizing"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1451
+#: includes/class-kimo-admin.php:1510
+msgid "Pause"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1452
+msgid "Skip this image"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1454
+msgid "It keeps going in the background after you leave this screen, and goes faster while the screen is open. You can pause any time."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1456
+msgid "The background part doesn't seem to run on this site (WordPress's scheduled tasks may be turned off). Keep this screen open to make progress."
+msgstr ""
+
+#. translators: 1: size to add, 2: number of new files
+#: includes/class-kimo-admin.php:1466
+msgid "This will add about %1$s and about %2$s new files."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1472
+msgid "That may not fit. The plugin will pause by itself before space runs out. To fit more: turn off backups, or make WebP copies only."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1475
+msgid "That may be more files than your hosting plan allows. The plugin will pause by itself before the limit. To add fewer files: turn off backups, or make WebP copies only."
+msgstr ""
+
+#. translators: %s: suggested limit, e.g. 2 GB
+#: includes/class-kimo-admin.php:1481
+msgid "Before you start: set a space limit in Settings so the plugin stays within your hosting plan. Suggested: %s GB."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1487
+msgid "Includes backups of the originals."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1487
+msgid "Backups are off, so only the WebP/AVIF copies take space."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1489
+msgid "Based on images done so far."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1489
+msgid "A first guess; it gets more exact as images are done."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1492
+msgid "Change hours, limits or email in Settings"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1501
+msgid "Undo: restore all images"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1502
+msgid "Puts every optimized image back as it was and removes the WebP/AVIF copies, a little at a time. Images whose backup was deleted keep their smaller file; only their copies are removed. Optimizing is paused while this runs."
+msgstr ""
+
+#. translators: %s: number of images
+#: includes/class-kimo-admin.php:1507
+msgid "Restore all %s optimized images to their originals and remove their WebP/AVIF copies?"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1509
+msgid "Restore all"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1512
+msgid "Hide"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1512
+msgid "Stop restoring"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1519
+msgid "How it works"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1521
+msgid "Newest images first, since readers see them most."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1522
+msgid "Same file names, so every post keeps working."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1523
+msgid "An image is only replaced if it gets at least 10% smaller at good quality."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1524
+msgid "It takes a break when your server gets busy."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1525
+msgid "It pauses before disk space runs out, and tells you."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1550
+msgid "What your server can do with images, and how fast it is."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1554
+#: includes/class-kimo-admin.php:1569
+msgid "Hidden by your host"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1556
+msgid "very busy"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1556
+msgid "somewhat busy"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1556
+msgid "quiet"
+msgstr ""
+
+#. translators: 1: busy level, e.g. quiet, 2: tasks per CPU core
+#: includes/class-kimo-admin.php:1558
+msgid "%1$s (%2$s tasks waiting per CPU core)"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1562
+msgid "Type of hosting"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1563
+msgid "Makes WebP"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1564
+msgid "Makes AVIF"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1564
+msgid "AVIF files are usually smaller than WebP, but take longer to make."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1565
+msgid "Imagick"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1565
+msgid "Not installed"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1565
+msgid "An image engine that usually makes smaller AVIF files than GD."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1566
+msgid "Memory for PHP"
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-kimo-admin.php:1566
+#: includes/class-kimo-admin.php:1568
+msgid "No limit"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1566
+msgid "How much memory one request may use. Big photos need more."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-kimo-admin.php:1568
+msgid "Time limit per request"
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-kimo-admin.php:1568
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-kimo-admin.php:1569
+msgid "CPU cores"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1570
+msgid "How busy it was"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1570
+msgid "Measured before the plugin did any work."
+msgstr ""
+
+#. translators: %s: pixels, e.g. 2560
+#: includes/class-kimo-admin.php:1572
+msgid "Very large photos"
+msgstr ""
+
+#. translators: %s: pixels, e.g. 2560
+#: includes/class-kimo-admin.php:1572
+msgid "WordPress shows a smaller copy (up to %s px wide)"
+msgstr ""
+
+#. translators: %s: pixels, e.g. 2560
+#: includes/class-kimo-admin.php:1572
+msgid "WordPress keeps the full size"
+msgstr ""
+
+#. translators: %s: pixels, e.g. 2560
+#: includes/class-kimo-admin.php:1572
+msgid "We optimize the copy your visitors actually see."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1576
+msgid "What we found"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1601
+msgid "Speed test"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1602
+msgid "Converts a test picture the plugin makes (1600 × 1067) with each engine on your server, times it, then tunes picture quality. It takes about a minute and doesn't touch your images."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1604
+msgid "Run the speed test again"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1610
+msgid "Engine"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1611
+msgid "Makes"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1612
+msgid "Time"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1613
+msgid "File is smaller by"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1614
+msgid "Note"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1632
+msgid "Best"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-kimo-admin.php:1646
+msgid "Tested %s. The test picture is made the same way each time, so you can compare runs on this server."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1654
+msgid "Picture quality"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1656
+msgid "Not tuned yet. Run the speed test: it also picks quality settings that look the same on every server. Until then, safe standard settings are used."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1658
+msgid "The same quality number looks different on different servers, so we tuned it on yours: each format uses the smallest setting (and the best engine) that still looks the same, and your JPEGs keep an even stricter standard because they replace the original."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1661
+msgid "WebP copies"
+msgstr ""
+
+#. translators: 1: quality number, 2: percent smaller
+#: includes/class-kimo-admin.php:1664
+#: includes/class-kimo-admin.php:1671
+#: includes/class-kimo-admin.php:1679
+msgid "Quality %1$d · sample photo %2$s%% smaller"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1668
+msgid "AVIF copies"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1676
+msgid "Your JPEGs, re-saved"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1681
+msgid "An image is only replaced when it gets at least 10% smaller; otherwise it's left exactly as it was."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1684
+msgid "Copies made"
+msgstr ""
+
+#. translators: %s: percentage points
+#: includes/class-kimo-admin.php:1690
+msgid "On your server, AVIF is %s percentage points smaller than WebP."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1706
+msgid "Why:"
+msgstr ""
+
+#. translators: %s: profile name
+#: includes/class-kimo-admin.php:1716
+msgid "You chose %s in Settings, so that pace is used instead."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1727
+msgid "Could your server do more?"
+msgstr ""
+
+#: includes/class-kimo-admin.php:1728
+msgid "Optional. Everything works without these changes; they only make it faster or the files smaller."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1752
+msgid "Ask your host to turn on Imagick."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1753
+msgid "On our test servers, Imagick made AVIF files noticeably smaller than GD at about the same speed."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1759
+msgid "Raise PHP memory to 512 MB."
+msgstr ""
+
+#: includes/class-kimo-admin.php:1760
+msgid "Lets the plugin convert bigger photos with GD. On cPanel: MultiPHP INI Editor, memory_limit."
+msgstr ""
+
+#: includes/class-kimo-delivery.php:513
+msgid "Enter the address of a page on this site."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-kimo-delivery.php:533
+msgid "The page couldn't be loaded (status %d). A firewall such as Cloudflare's \"Under Attack\" mode can block this check."
+msgstr ""
+
+#: includes/class-kimo-media.php:48
+msgid "That didn't work. Please try again."
+msgstr ""
+
+#: includes/class-kimo-media.php:49
+msgid "Put back the original image and remove its WebP/AVIF copies?"
+msgstr ""
+
+#: includes/class-kimo-media.php:50
+msgid "This image's backup was deleted, so the original can't come back. Remove its WebP/AVIF copies only?"
+msgstr ""
+
+#. translators: 1: percent, 2: size before, 3: size after
+#: includes/class-kimo-media.php:119
+msgid "%1$d%% smaller (%2$s → %3$s)"
+msgstr ""
+
+#: includes/class-kimo-media.php:121
+msgid "Already well compressed (perhaps by another optimizer), so the original was kept as it was."
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-kimo-media.php:129
+msgid "WebP %s"
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-kimo-media.php:133
+msgid "AVIF %s"
+msgstr ""
+
+#. translators: %s: sizes, e.g. "298.8 KB → 257 KB · WebP 140 KB"
+#: includes/class-kimo-media.php:136
+msgid "Main image: %s"
+msgstr ""
+
+#. translators: %d: number of files
+#: includes/class-kimo-media.php:138
+msgid "All sizes together (%d file):"
+msgid_plural "All sizes together (%d files):"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: size
+#: includes/class-kimo-media.php:143
+msgid "WebP copies %s"
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-kimo-media.php:147
+msgid "AVIF copies %s"
+msgstr ""
+
+#: includes/class-kimo-media.php:156
+msgid "original backed up"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-kimo-media.php:159
+msgid "backup deleted %s"
+msgstr ""
+
+#: includes/class-kimo-media.php:166
+msgid "Restore original"
+msgstr ""
+
+#: includes/class-kimo-media.php:166
+msgid "Remove WebP/AVIF copies"
+msgstr ""
+
+#: includes/class-kimo-media.php:168
+msgid "This image was optimized by an earlier version, so the plugin cannot check that it is unchanged. Put the original back anyway? A newer file would be replaced."
+msgstr ""
+
+#: includes/class-kimo-media.php:168
+msgid "Restore anyway (unverified)"
+msgstr ""
+
+#: includes/class-kimo-media.php:175
+msgid "Not optimized yet"
+msgstr ""
+
+#: includes/class-kimo-media.php:177
+msgid "Couldn't be optimized"
+msgstr ""
+
+#: includes/class-kimo-media.php:178
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-kimo-media.php:179
+msgid "File is missing from the server"
+msgstr ""
+
+#: includes/class-kimo-media.php:187
+msgid "Try again"
+msgstr ""
+
+#: includes/class-kimo-media.php:187
+msgid "Optimize now"
+msgstr ""
+
+#: includes/class-kimo-media.php:203
+msgid "Not enough free disk space."
+msgstr ""
+
+#: includes/class-kimo-media.php:204
+msgid "The backup couldn't be saved, so the original was left alone."
+msgstr ""
+
+#: includes/class-kimo-media.php:205
+msgid "Too big for the memory PHP is allowed to use."
+msgstr ""
+
+#: includes/class-kimo-media.php:206
+msgid "The image engine couldn't convert it."
+msgstr ""
+
+#: includes/class-kimo-media.php:207
+msgid "WordPress has no size information for this image."
+msgstr ""
+
+#: includes/class-kimo-media.php:208
+msgid "Original restored."
+msgstr ""
+
+#: includes/class-kimo-media.php:209
+msgid "Copies removed. Some originals had no backup and stay compressed."
+msgstr ""
+
+#: includes/class-kimo-media.php:210
+msgid "WebP/AVIF copies removed. The original had no backup, so it stays compressed."
+msgstr ""
+
+#: includes/class-kimo-media.php:211
+msgid "Some sizes were left as they were: the disk or hosting plan was full."
+msgstr ""
+
+#: includes/class-kimo-media.php:212
+msgid "The server stopped the work on this image twice (it may be too large for the server). It was skipped. Use Try again to retry it."
+msgstr ""
+
+#: includes/class-kimo-media.php:213
+msgid "Skipped by you. Use Try again to optimize it later."
+msgstr ""
+
+#: includes/class-kimo-media.php:214
+msgid "Some originals couldn't be fully put back: they changed after optimizing, their backup didn't match, or a copy couldn't be removed. Nothing was overwritten. Try again."
+msgstr ""
+
+#: includes/class-kimo-media.php:215
+msgid "Optimized by an earlier version, so it can't be checked against its backup. Restore is only possible with \"Restore anyway\"."
+msgstr ""
+
+#: includes/class-kimo-media.php:216
+msgid "The file was replaced after it was optimized. The old copies were removed and the new file will be optimized again."
+msgstr ""
+
+#: includes/class-kimo-media.php:217
+msgid "The file was replaced, but some old copies or backups couldn't be removed. They are not served. The new file will be optimized once they are gone (retried daily). Check the file permissions."
+msgstr ""
+
+#: includes/class-kimo-media.php:218
+msgid "WordPress rebuilt some image sizes, but their old WebP/AVIF copies couldn't be removed yet. They are not served, and removal is retried daily."
+msgstr ""
+
+#: includes/class-kimo-media.php:219
+msgid "The file was replaced while it was being optimized. Nothing was overwritten; it will be checked again."
+msgstr ""
+
+#: includes/class-kimo-media.php:220
+msgid "The plugin couldn't update its list of copies that must not be served (database problem), so this image was left as it was. It is tried again once the list works."
+msgstr ""
+
+#: includes/class-kimo-media.php:221
+msgid "This rotated photo needs GD or Imagick to be turned upright before conversion, so it was left alone."
+msgstr ""
+
+#: includes/class-kimo-media.php:222
+msgid "WordPress rebuilt some image sizes. The rebuilt sizes are not optimized."
+msgstr ""
+
+#: includes/class-kimo-media.php:223
+msgid "An older backup of this image doesn't match the current file, so the image was left alone."
+msgstr ""
+
+#: includes/class-kimo-media.php:224
+msgid "A converted copy couldn't be saved, so it was not kept."
+msgstr ""
+
+#: includes/class-kimo-media.php:225
+msgid "A smaller working copy of this large photo couldn't be made, so it was left alone."
+msgstr ""
+
+#: includes/class-kimo-media.php:257
+msgid "This image is already being optimized."
+msgstr ""
+
+#: includes/class-kimo-plugin.php:331
+msgid "Help & support"
+msgstr ""
+
+#: includes/class-kimo-profile.php:37
+msgid "Gentle"
+msgstr ""
+
+#: includes/class-kimo-profile.php:38
+msgid "Standard"
+msgstr ""
+
+#: includes/class-kimo-profile.php:39
+msgid "Turbo"
+msgstr ""
+
+#: includes/class-kimo-profile.php:52
+msgid "Works slowly with long pauses, so a busy or small server stays fast for your visitors."
+msgstr ""
+
+#: includes/class-kimo-profile.php:53
+msgid "A steady pace with short pauses. Right for most hosting."
+msgstr ""
+
+#: includes/class-kimo-profile.php:54
+msgid "Works quickly with hardly any pauses. Only for a strong server with room to spare."
+msgstr ""
+
+#. translators: %s: seconds per megapixel, e.g. 0.35
+#: includes/class-kimo-profile.php:107
+msgid "Speed test: AVIF takes %s seconds per megapixel on this server."
+msgstr ""
+
+#. translators: %s: seconds per megapixel, e.g. 0.12
+#: includes/class-kimo-profile.php:112
+msgid "Speed test: WebP takes %s seconds per megapixel on this server."
+msgstr ""
+
+#: includes/class-kimo-profile.php:118
+msgid "The speed test hasn't run yet, so this is a safe first guess."
+msgstr ""
+
+#. translators: %s: load per CPU core, e.g. 8.6
+#: includes/class-kimo-profile.php:132
+msgid "Your server was already very busy before we started (%s tasks waiting per CPU core), so we go gently."
+msgstr ""
+
+#: includes/class-kimo-profile.php:134
+msgid "Your server shares its power with other work, so we keep a steady pace instead of Turbo."
+msgstr ""
+
+#. translators: %s: PHP memory limit, e.g. 256M
+#: includes/class-kimo-profile.php:141
+msgid "PHP memory is %s. Turbo needs 512 MB or more."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-kimo-profile.php:146
+msgid "Each request may only run for %d seconds, so we work in very small steps."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-kimo-profile.php:149
+msgid "Each request may only run for %d seconds. Turbo needs 3 minutes or more."
+msgstr ""
+
+#: includes/class-kimo-profile.php:155
+msgid "Imagick on this server can't make AVIF. Turbo needs Imagick with AVIF."
+msgstr ""
+
+#: includes/class-kimo-profile.php:156
+msgid "This server converts images with GD only. Turbo needs Imagick with AVIF."
+msgstr ""
+
+#: includes/class-kimo-quality.php:305
+msgid "WebP and AVIF for every size"
+msgstr ""
+
+#: includes/class-kimo-quality.php:306
+msgid "WebP for every size, AVIF for large images only"
+msgstr ""
+
+#: includes/class-kimo-quality.php:307
+msgid "WebP only"
+msgstr ""
+
+#. translators: %s: size, e.g. 20 GB
+#: includes/class-kimo-space.php:392
+msgid "Kapatagan Image Optimizer reached the space limit you set (%s) for its WebP/AVIF copies and backups, so it paused."
+msgstr ""
+
+#: includes/class-kimo-space.php:394
+msgid "Kapatagan Image Optimizer paused because it is close to the number of files your hosting plan (or your own limit in Settings) allows."
+msgstr ""
+
+#: includes/class-kimo-space.php:396
+msgid "Kapatagan Image Optimizer paused because your server refused to save a file: the disk or your hosting plan's space or file limit is full. The image it was working on was left unchanged."
+msgstr ""
+
+#: includes/class-kimo-space.php:399
+msgid "Kapatagan Image Optimizer paused because your hosting plan's disk space is almost used up."
+msgstr ""
+
+#. translators: %s: free space, e.g. 450 MB
+#: includes/class-kimo-space.php:401
+msgid "Kapatagan Image Optimizer paused because your hosting plan's disk space is almost used up (%s left)."
+msgstr ""
+
+#: includes/class-kimo-space.php:404
+msgid "Kapatagan Image Optimizer paused because your server is running out of disk space."
+msgstr ""
+
+#. translators: %s: free space, e.g. 1.8 GB
+#: includes/class-kimo-space.php:406
+msgid "Kapatagan Image Optimizer paused because your server is running out of disk space (%s free)."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-kimo-space.php:419
+msgid "[%s] Image optimizing paused: disk space"
+msgstr ""
+
+#: includes/class-kimo-space.php:421
+msgid "No image was changed without room to spare. To continue: free up space, raise your hosting plan's limit or the limit in Settings, delete old backups, or turn off backups in Settings. Then press Resume."
+msgstr ""
+
+#: includes/class-kimo-space.php:423
+msgid "You get this email once each time space runs low."
+msgstr ""

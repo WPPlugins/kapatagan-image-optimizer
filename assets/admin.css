@@ -1,0 +1,90 @@
+/* Kapatagan Image Optimizer — follows the Kapatagan plugin UI standard. */
+
+.kimo-wrap { max-width: 1200px; }
+.kimo-lead { font-size: 14px; color: #50575e; margin: 4px 0 16px; }
+
+.kimo-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px 20px;
+	margin: 0 0 16px;
+	max-width: 900px;
+	box-sizing: border-box;
+}
+.kimo-card-wide { max-width: 1200px; }
+.kimo-card h2 { margin: 0 0 6px; font-size: 16px; }
+.kimo-intro { margin: 0 0 12px; color: #50575e; }
+.kimo-help { color: #646970; font-size: 13px; }
+.kimo-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+.kimo-link { text-decoration: none; }
+.kimo-bad { color: #d93025; }
+
+/* Tiles */
+.kimo-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; max-width: 1000px; margin: 0 0 16px; }
+.kimo-tile { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 14px 16px; }
+.kimo-tile-num { display: block; font-size: 26px; font-weight: 600; line-height: 1.2; color: #1d2327; }
+.kimo-tile-label { display: block; color: #50575e; margin-top: 4px; }
+.kimo-tile-warn { border-color: #e37400; }
+.kimo-tile-good .kimo-tile-num { color: #1e8e3e; }
+.kimo-tile-warn .kimo-tile-num { color: #e37400; }
+.kimo-missing-note { max-width: 900px; margin: -8px 0 16px; }
+
+/* Progress */
+.kimo-progress { height: 10px; background: #f0f0f1; border-radius: 6px; overflow: hidden; margin: 8px 0; }
+.kimo-progress-bar { display: block; height: 100%; background: #2271b1; transition: width .4s ease; }
+
+/* Pills and badges */
+.kimo-pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #fff; background: #8c8f94; vertical-align: middle; }
+.kimo-pill-turbo, .kimo-pill-good { background: #1e8e3e; }
+.kimo-pill-standard { background: #2271b1; }
+.kimo-pill-gentle { background: #e37400; }
+.kimo-badge { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; color: #1e8e3e; background: #e6f4ea; vertical-align: middle; }
+
+/* Callouts */
+.kimo-callout { border-left: 4px solid #2271b1; background: #f0f6fc; padding: 8px 14px; margin: 0 0 16px; max-width: 900px; box-sizing: border-box; border-radius: 4px; }
+.kimo-callout p { margin: 6px 0; }
+.kimo-callout-warn { border-left-color: #e37400; background: #fef7e6; }
+
+/* Lists */
+.kimo-facts, .kimo-reasons, .kimo-tips { margin: 0 0 8px 0; }
+.kimo-facts li, .kimo-reasons li, .kimo-tips li { margin: 0 0 8px; }
+.kimo-reasons, .kimo-tips { list-style: disc; padding-left: 20px; }
+
+/* Tables */
+.kimo-table th[scope="row"] { width: 240px; }
+
+/* Fields */
+.kimo-field { margin: 0 0 12px; }
+.kimo-field > label:not(.kimo-switch) { display: block; font-weight: 600; margin-bottom: 6px; }
+.kimo-field select { max-width: 100%; }
+.kimo-field .kimo-help { margin: 6px 0 0; }
+
+/* Switch */
+.kimo-switch { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 600; }
+.kimo-switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.kimo-switch-ui { position: relative; width: 36px; height: 20px; border-radius: 999px; background: #8c8f94; transition: background .2s; flex: 0 0 auto; }
+.kimo-switch-ui::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .2s; }
+.kimo-switch input:checked + .kimo-switch-ui { background: #2271b1; }
+.kimo-switch input:checked + .kimo-switch-ui::after { transform: translateX(16px); }
+.kimo-switch input:focus-visible + .kimo-switch-ui { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2271b1; }
+
+/* Sticky save bar */
+.kimo-savebar { position: sticky; bottom: 0; z-index: 10; background: #fff; border-top: 1px solid #dcdcde; padding: 12px 20px; margin: 0 0 16px; max-width: 900px; box-sizing: border-box; box-shadow: 0 -2px 6px rgba(0,0,0,.04); }
+
+/* Support card */
+.kimo-coffee { display: inline-block; background: #ffdd00; color: #000; font-weight: 600; text-decoration: none; padding: 6px 14px; border-radius: 6px; }
+.kimo-coffee:hover, .kimo-coffee:focus { background: #f5d300; color: #000; }
+
+/* v0.3: Optimize library */
+.kimo-warn { color: #996800; }
+.kimo-list { list-style: disc; margin: 8px 0 0 20px; }
+.kimo-list li { margin: 4px 0; }
+.kimo-hours-range { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 10px 0 4px; }
+.kimo-bulk-line { font-size: 14px; font-weight: 600; }
+#kimo-bulk .kimo-progress { height: 14px; }
+.kimo-hours-range[hidden] { display: none; }
+/* WordPress's .button sets display, which would show a hidden button. */
+.kimo-wrap [hidden] { display: none !important; }
+.kimo-num { width: 10em; }
+.kimo-check-out p { margin: 6px 0; }
